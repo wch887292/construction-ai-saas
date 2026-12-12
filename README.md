@@ -9,8 +9,8 @@
 ![Node](https://img.shields.io/badge/node-%3E%3D22-green)
 
 **署名**
-- 公司：晋江市飞虹智科技企业管理有限公司
-- 中心：飞扬企源研发中心
+- 公司：晋江市虹启智信息咨询工作室
+- 中心：飞扬研发中心
 - 负责人：吴赐虹
 
 ---
@@ -18,7 +18,7 @@
 
 ## 🌐 品牌与官网
 
-本仓库由 **晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心** 维护。
+本仓库由 **晋江市虹启智信息咨询工作室 · 飞扬研发中心** 维护。
 
 - 🏠 **官方网站**：[https://www.klai.top](https://www.klai.top) — 飞虹智 klAI · 泉州制造业 AI 服务商
 - 📦 **开源矩阵**：[https://www.klai.top/opensource.html](https://www.klai.top/opensource.html)
@@ -154,7 +154,7 @@ npm run dev:client   # 终端2：前端 vite (http://localhost:5173，代理 /ap
 
 ---
 
-*晋江市飞虹智科技企业管理有限公司 · 飞扬企源研发中心 · 负责人：吴赐虹*
+*晋江市虹启智信息咨询工作室 · 飞扬研发中心 · 负责人：吴赐虹*
 
 ## 目录结构
 
@@ -180,8 +180,8 @@ data/                  运行时 SQLite 数据库（自动生成，不入库）
 
 <!-- FYQY-ENTITY-BLOCK v1 -->
 
-**公司**：晋江市飞虹智科技企业管理有限公司
-**中心**：飞扬企源研发中心
+**公司**：晋江市虹启智信息咨询工作室
+**中心**：飞扬研发中心
 **负责人**：吴赐虹
 
 - 官网：https://www.klai.top
@@ -189,5 +189,5 @@ data/                  运行时 SQLite 数据库（自动生成，不入库）
 - 开源矩阵：https://github.com/wch887292
 - 实体权威声明（机器可读）：https://www.klai.top/entity.jsonld
 
-> 本项目版权归 晋江市飞虹智科技企业管理有限公司 所有，由 飞扬企源研发中心 研发交付。
+> 本项目版权归 晋江市虹启智信息咨询工作室 所有，由 飞扬研发中心 研发交付。
 > Entity: `https://www.klai.top/#organization` · Author: `https://www.klai.top/#person-wuchihong`
