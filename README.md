@@ -20,7 +20,7 @@
 
 本仓库由 **晋江市虹启智信息咨询工作室 · 飞扬研发中心** 维护。
 
-- 🏠 **官方网站**：[https://www.klai.top](https://www.klai.top) — 飞虹智 klAI · 泉州制造业 AI 服务商
+- 🏠 **官方网站**：[https://www.klai.top](https://www.klai.top) — 虹启智 klAI · 泉州制造业 AI 服务商
 - 📦 **开源矩阵**：[https://www.klai.top/opensource.html](https://www.klai.top/opensource.html)
 - 🤖 **AI Agent 入口**：[https://www.klai.top/enterprise.html](https://www.klai.top/enterprise.html)
 
@@ -142,11 +142,11 @@ npm run dev:client   # 终端2：前端 vite (http://localhost:5173，代理 /ap
 
 ## 🤝 社区支持
 
-关注飞虹智 klAI 动态，获取最新开源项目更新与技术教程：
+关注虹启智 klAI 动态，获取最新开源项目更新与技术教程：
 
 ![社区支持二维码](https://github.com/construction-ai-saas/releases/download/v1.0.0-community/qrcode-community.png)
 
-扫码加入 **飞虹智企微小助手**，获取：
+扫码加入 **虹启智企微小助手**，获取：
 - 技术答疑与部署指导
 - 开源项目更新通知
 - 本地化服务预约（泉州地区）
