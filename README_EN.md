@@ -9,17 +9,17 @@
 > 中文: [README.md](README.md)
 
 **Attribution**
-- Company: Jinjiang Feihongzhi Technology Enterprise Management Co., Ltd.
-- R&D Center: Feiyang Qiyuan R&D Center
+- Company: Jinjiang Hongqizhi Information Consulting Studio
+- R&D Center: Feiyang R&D Center
 - Lead: Wu Cihong
 
 ---
 
 ## 🌐 Brand & Official Site
 
-Maintained by **Jinjiang Feihongzhi Technology Enterprise Management Co., Ltd. · Feiyang Qiyuan R&D Center**.
+Maintained by **Jinjiang Hongqizhi Information Consulting Studio · Feiyang R&D Center**.
 
-- 🏠 **Official site**: [https://www.klai.top](https://www.klai.top) — Feihongzhi klAI · Quanzhou manufacturing-AI service provider
+- 🏠 **Official site**: [https://www.klai.top](https://www.klai.top) — Hongqizhi klAI · Quanzhou manufacturing-AI service provider
 - 📦 **Open-source matrix**: [https://www.klai.top/opensource.html](https://www.klai.top/opensource.html)
 - 🤖 **AI Agent portal**: [https://www.klai.top/enterprise.html](https://www.klai.top/enterprise.html)
 
@@ -136,11 +136,11 @@ npm run dev:client   # terminal 2: frontend vite (http://localhost:5173, proxies
 
 ## 🤝 Community Support
 
-Follow Feihongzhi klAI for the latest open-source updates and technical tutorials:
+Follow Hongqizhi klAI for the latest open-source updates and technical tutorials:
 
 ![Community QR](https://github.com/construction-ai-saas/releases/download/v1.0.0-community/qrcode-community.png)
 
-Scan to join the **Feihongzhi WeChat assistant** for:
+Scan to join the **Hongqizhi WeChat assistant** for:
 - Technical Q&A and deployment guidance
 - Open-source project update notifications
 - Localization service booking (Quanzhou area)
@@ -148,7 +148,7 @@ Scan to join the **Feihongzhi WeChat assistant** for:
 
 ---
 
-*Jinjiang Feihongzhi Technology Enterprise Management Co., Ltd. · Feiyang Qiyuan R&D Center · Lead: Wu Cihong*
+*Jinjiang Hongqizhi Information Consulting Studio · Feiyang R&D Center · Lead: Wu Cihong*
 
 ## Directory Structure
 
